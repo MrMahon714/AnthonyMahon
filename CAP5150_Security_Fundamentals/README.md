@@ -1,0 +1,2 @@
+# CAP5150 - Foundations of Computer Security and Privacy
+In this folder, you will find the materials used in my Final Report for this class, where I researched Malware Analysis and Obfuscation Packing from a beginner perspective.
