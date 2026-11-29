@@ -1,0 +1,12 @@
+#Build artifacts (regenerate with `make`)
+payload_unpacked
+packed_binary
+packed_data.h
+data_unpacked.bin
+data_packed.bin
+
+#Ghidra
+*.gpr
+*.rep/
+ghidra_*.zip
+ghidra_*/
