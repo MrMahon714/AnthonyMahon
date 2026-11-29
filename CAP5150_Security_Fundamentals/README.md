@@ -5,7 +5,7 @@ In this folder, you will find the materials used in my Final Report for this cla
 
 Requires `gcc` and `python3`.
 
-make
+### make (within the `packer_project_code` folder)
 
 This produces two binaries:
 - `payload_unpacked`-> the benign target program
